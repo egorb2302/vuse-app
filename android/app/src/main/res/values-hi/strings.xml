@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_text_label">vuse से समझाएँ</string>
+    <string name="widget_description">जो सीख रहे हैं उसे जारी रखें</string>
+    <string name="widget_empty">शुरू करने के लिए सामग्री जोड़ें</string>
+</resources>

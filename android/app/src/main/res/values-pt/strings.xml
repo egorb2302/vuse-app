@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_text_label">Explicar com o vuse</string>
+    <string name="widget_description">Continue o que você está aprendendo</string>
+    <string name="widget_empty">Adicione material para começar</string>
+</resources>

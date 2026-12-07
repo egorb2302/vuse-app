@@ -1,0 +1,21 @@
+{
+  "name": "vuse-api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --disable-warning=ExperimentalWarning --test --test-timeout=60000 test/*.test.mjs",
+    "test:unit": "node --disable-warning=ExperimentalWarning --test --test-timeout=60000 test/assessment.test.mjs test/provider.test.mjs test/http.test.mjs test/auth.test.mjs test/gates.test.mjs test/quota.test.mjs test/local-server.test.mjs test/evaluate.test.mjs test/cloudflare.test.mjs",
+    "test:worker": "node --test --test-timeout=120000 test/worker.test.mjs",
+    "dev": "node --disable-warning=ExperimentalWarning src/local-server.mjs",
+    "evaluate": "node scripts/evaluate.mjs",
+    "cf:check": "node scripts/cloudflare.mjs check"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "miniflare": "5.20261103.0-beta",
+    "wrangler": "4.157.0"
+  }
+}

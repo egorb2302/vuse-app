@@ -1,0 +1,22 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "vuse-api-core",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "durable_objects": {
+    "bindings": [{ "name": "QUOTA", "class_name": "QuotaGate" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["QuotaGate"] }],
+  "vars": {
+    "VUSE_DAILY_LIMIT": "300",
+    "VUSE_MAX_ACTIVE": "2",
+    "VUSE_DAILY_SPEND_LIMIT_USD": "0.50",
+    "VUSE_USER_DAILY_LIMIT": "10",
+    "VUSE_APP_LATEST_VERSION": "0.14.0",
+    "VUSE_APP_DOWNLOAD_URL": "https://github.com/egorb2302/vuse-releases/releases/latest/download/vuse.apk",
+    "GOOGLE_WEB_CLIENT_ID": "354814495001-cbuu9a90fn1f4a0d6m7g75rr0o53k9a5.apps.googleusercontent.com",
+    "GOOGLE_ANDROID_CLIENT_IDS": "354814495001-neej57vqksvpteaofh4v1fe9ocujsh8i.apps.googleusercontent.com,354814495001-2i9cdp7vrknq78tmmjsi7ddpqgl6mffs.apps.googleusercontent.com"
+  }
+}

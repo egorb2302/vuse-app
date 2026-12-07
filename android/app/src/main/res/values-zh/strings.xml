@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_text_label">用 vuse 讲解</string>
+    <string name="widget_description">继续你正在学习的内容</string>
+    <string name="widget_empty">添加资料即可开始</string>
+</resources>

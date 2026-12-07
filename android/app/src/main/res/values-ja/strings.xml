@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="process_text_label">vuse で説明する</string>
+    <string name="widget_description">学習中の内容を続けましょう</string>
+    <string name="widget_empty">教材を追加して始めましょう</string>
+</resources>
